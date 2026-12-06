@@ -2,7 +2,7 @@
 
 Maioria dos projetos e estudos se encontram aqui.
 
-<!--github stats-->
+<!--github stats
 <div align="center" style="display: inline">
    <a href="https://github.com/nmpo">
    <div style="display: inline_block">
@@ -10,6 +10,7 @@ Maioria dos projetos e estudos se encontram aqui.
       <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nmpo&layout=compact&langs_count=7&theme=dark"/>
    </div>
 </div>
+-->
 
 <!--snake commits-->
 <div>
